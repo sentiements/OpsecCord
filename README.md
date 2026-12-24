@@ -83,7 +83,7 @@ The full source code of each version is in its release, as `OpsecCord-source.zip
 
 ## Credits and license
 
-OpsecCord is made by [sentiements](https://github.com/sentiements) With inspiration from a friend [DisCol](https://github.com/DamiX455/DisCol) by Drakco_L.
+OpsecCord is made by [sentiements](https://github.com/sentiements)
 
 Copyright (C) 2026 Drakco_L. Changes for OpsecCord are listed in `OPSECCORD.md`, inside the source code.
 
